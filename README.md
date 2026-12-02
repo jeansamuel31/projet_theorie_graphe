@@ -91,6 +91,15 @@ Les résultats sont automatiquement sauvegardés dans `LC9-TracesExecution/LC9-t
 
 ---
 
+## Applications réelles
+
+Floyd-Warshall est utilisé dans de nombreux domaines :
+
+- **GPS et navigation** : calcul des itinéraires optimaux entre toutes les paires de villes dans un réseau routier
+- **Réseaux informatiques** : protocole de routage OSPF, qui détermine les chemins les plus courts entre routeurs
+- **Analyse de réseaux sociaux** : détection de relations indirectes et calcul de la proximité entre utilisateurs
+- **Finance** : détection d'opportunités d'arbitrage dans les graphes de taux de change (un cycle de poids négatif = arbitrage possible)
+
 ## Algorithme de Floyd-Warshall
 
 L'algorithme calcule les plus courts chemins entre **toutes les paires de sommets** en complexité **O(n³)**, où n est le nombre de sommets.
